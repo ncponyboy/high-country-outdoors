@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T18:43:26Z",
+  "last_updated": "2026-11-29T19:03:25Z",
   "total_trails": 25,
   "sources": [
     "NPS",
@@ -120,7 +120,14 @@
         "last_updated": "2026-03-13T07:00:00Z",
         "source": "USFS Pisgah"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "80c3d4f6-2651-4621-ad0c-0363bfb368f6",
+          "type": "flood",
+          "message": "Recent heavy rain (1.4\") \u2014 water crossings may be elevated",
+          "posted": "2026-11-29T19:03:23Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48970"
     },
     {
@@ -546,7 +553,14 @@
         "last_updated": "2026-03-14T08:00:00Z",
         "source": "USFS Jefferson"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "10d76ff2-7bba-4685-914d-fdb0f6102720",
+          "type": "flood",
+          "message": "Recent heavy rain (1.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-11-29T19:03:25Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/gwj/recarea/?recid=7075"
     },
     {
