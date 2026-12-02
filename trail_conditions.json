@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T23:57:34Z",
+  "last_updated": "2026-12-02T08:34:21Z",
   "total_trails": 25,
   "sources": [
     "NPS",
@@ -374,14 +374,7 @@
         "last_updated": "2026-03-13T09:00:00Z",
         "source": "USFS Cherokee"
       },
-      "alerts": [
-        {
-          "id": "1c95997b-8dea-4f02-9cf0-8a91a34861ab",
-          "type": "flood",
-          "message": "Recent heavy rain (1.0\") \u2014 water crossings may be elevated",
-          "posted": "2026-11-30T23:57:33Z"
-        }
-      ],
+      "alerts": [],
       "source_url": "https://www.appalachiantrail.org"
     },
     {
@@ -582,14 +575,7 @@
         "last_updated": "2026-03-14T08:30:00Z",
         "source": "VA DCR Grayson Highlands"
       },
-      "alerts": [
-        {
-          "id": "1654df66-cac2-44e9-85e9-3d5b1465196d",
-          "type": "flood",
-          "message": "Recent heavy rain (1.0\") \u2014 water crossings may be elevated",
-          "posted": "2026-11-30T23:57:34Z"
-        }
-      ],
+      "alerts": [],
       "source_url": "https://www.dcr.virginia.gov/state-parks/grayson-highlands"
     },
     {
