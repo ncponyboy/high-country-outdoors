@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T02:22:28Z",
+  "last_updated": "2026-12-15T08:23:36Z",
   "total_trails": 25,
   "sources": [
     "NPS",
@@ -34,7 +34,14 @@
         "last_updated": "2026-03-13T08:00:00Z",
         "source": "USFS Pisgah"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "d91a559d-2e49-4f36-82ce-f4d8a7108d65",
+          "type": "flood",
+          "message": "Recent heavy rain (2.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48952"
     },
     {
@@ -63,7 +70,14 @@
         "last_updated": "2026-03-12T14:00:00Z",
         "source": "USFS Grandfather"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "f085bbfd-4e33-4df5-a243-e3634327d83b",
+          "type": "flood",
+          "message": "Recent heavy rain (2.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48910"
     },
     {
@@ -91,7 +105,14 @@
         "last_updated": "2026-03-13T09:00:00Z",
         "source": "NPS Blue Ridge Parkway"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "a4f17ba3-c8ce-48de-b161-7255d5a55dc8",
+          "type": "flood",
+          "message": "Recent heavy rain (2.9\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.nps.gov/blri/planyourvisit/beacon-heights.htm"
     },
     {
@@ -120,7 +141,14 @@
         "last_updated": "2026-03-13T07:00:00Z",
         "source": "USFS Pisgah"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "4627d4a7-e9ca-4794-98e2-3856477db453",
+          "type": "flood",
+          "message": "Recent heavy rain (2.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48970"
     },
     {
@@ -148,7 +176,14 @@
         "last_updated": "2026-03-14T07:00:00Z",
         "source": "Grandfather Mountain State Park"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "71bbb7e9-bf25-4f8d-bb47-cf941839115e",
+          "type": "flood",
+          "message": "Recent heavy rain (3.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://grandfathermtn.com/grandfather-trail/"
     },
     {
@@ -205,7 +240,14 @@
         "last_updated": "2026-03-12T08:00:00Z",
         "source": "USFS Grandfather"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "034d3bee-f6a6-44c5-acd1-225f001353ce",
+          "type": "flood",
+          "message": "Recent heavy rain (2.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48915"
     },
     {
@@ -233,7 +275,14 @@
         "last_updated": "2026-03-13T08:30:00Z",
         "source": "USFS Pisgah"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "4b0fb48d-7811-4644-9864-a7011a4665e5",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48960"
     },
     {
@@ -261,7 +310,14 @@
         "last_updated": "2026-03-14T09:00:00Z",
         "source": "NPS Blue Ridge Parkway"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "f208546a-17a1-42d9-9bd9-2369b5e628da",
+          "type": "flood",
+          "message": "Recent heavy rain (3.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.nps.gov/blri/planyourvisit/linn-cove-viaduct.htm"
     },
     {
@@ -290,7 +346,14 @@
         "last_updated": "2026-03-11T16:00:00Z",
         "source": "USFS Grandfather"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "4f82b37f-381a-4dbc-b84b-c5b3be427953",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48930"
     },
     {
@@ -346,7 +409,14 @@
         "last_updated": "2026-03-14T07:30:00Z",
         "source": "USFS Cherokee"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "6200815a-ea24-4c71-bda3-f27ee8304f41",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/cherokee/recarea/?recid=34850"
     },
     {
@@ -374,7 +444,14 @@
         "last_updated": "2026-03-13T09:00:00Z",
         "source": "USFS Cherokee"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "117c92f7-613b-4515-8655-84fbcc1a716a",
+          "type": "flood",
+          "message": "Recent heavy rain (1.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-15T08:23:36Z"
+        }
+      ],
       "source_url": "https://www.appalachiantrail.org"
     },
     {
