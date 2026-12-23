@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T17:53:22Z",
+  "last_updated": "2026-12-23T17:47:03Z",
   "total_trails": 25,
   "sources": [
     "NPS",
@@ -34,7 +34,14 @@
         "last_updated": "2026-03-13T08:00:00Z",
         "source": "USFS Pisgah"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "8af9fa91-d2b0-480f-a0a1-ba410919c018",
+          "type": "flood",
+          "message": "Recent heavy rain (1.4\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:01Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48952"
     },
     {
@@ -63,7 +70,14 @@
         "last_updated": "2026-03-12T14:00:00Z",
         "source": "USFS Grandfather"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "74d5136f-ae56-402f-b958-3e0814279f93",
+          "type": "flood",
+          "message": "Recent heavy rain (1.9\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:01Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48910"
     },
     {
@@ -91,7 +105,14 @@
         "last_updated": "2026-03-13T09:00:00Z",
         "source": "NPS Blue Ridge Parkway"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "2b99fed2-ec36-48a4-bc8a-8d81272a3ecc",
+          "type": "flood",
+          "message": "Recent heavy rain (1.9\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:01Z"
+        }
+      ],
       "source_url": "https://www.nps.gov/blri/planyourvisit/beacon-heights.htm"
     },
     {
@@ -120,7 +141,14 @@
         "last_updated": "2026-03-13T07:00:00Z",
         "source": "USFS Pisgah"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "f34a5b3b-87a7-4f77-9533-8953e45a826f",
+          "type": "flood",
+          "message": "Recent heavy rain (1.8\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:01Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48970"
     },
     {
@@ -148,7 +176,14 @@
         "last_updated": "2026-03-14T07:00:00Z",
         "source": "Grandfather Mountain State Park"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "19eaaabe-79fa-4864-ad76-b5f044e3cbe3",
+          "type": "flood",
+          "message": "Recent heavy rain (2.5\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:01Z"
+        }
+      ],
       "source_url": "https://grandfathermtn.com/grandfather-trail/"
     },
     {
@@ -205,7 +240,14 @@
         "last_updated": "2026-03-12T08:00:00Z",
         "source": "USFS Grandfather"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "e1590ba7-219e-4942-85d2-2b561a6624fc",
+          "type": "flood",
+          "message": "Recent heavy rain (2.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:02Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48915"
     },
     {
@@ -233,7 +275,14 @@
         "last_updated": "2026-03-13T08:30:00Z",
         "source": "USFS Pisgah"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "c796faf1-3fef-4d02-97dc-39ee78356ea7",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:02Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48960"
     },
     {
@@ -261,7 +310,14 @@
         "last_updated": "2026-03-14T09:00:00Z",
         "source": "NPS Blue Ridge Parkway"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "9f0e6134-70a6-4459-aaee-a291cb465d6a",
+          "type": "flood",
+          "message": "Recent heavy rain (2.5\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:02Z"
+        }
+      ],
       "source_url": "https://www.nps.gov/blri/planyourvisit/linn-cove-viaduct.htm"
     },
     {
@@ -290,7 +346,14 @@
         "last_updated": "2026-03-11T16:00:00Z",
         "source": "USFS Grandfather"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "ec2d1d58-d95c-436a-8cb3-926058a46ce4",
+          "type": "flood",
+          "message": "Recent heavy rain (1.2\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:02Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48930"
     },
     {
@@ -346,7 +409,14 @@
         "last_updated": "2026-03-14T07:30:00Z",
         "source": "USFS Cherokee"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "0bf2b8c6-c0c2-4024-8045-48caf9b8bb87",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:02Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/cherokee/recarea/?recid=34850"
     },
     {
@@ -374,7 +444,14 @@
         "last_updated": "2026-03-13T09:00:00Z",
         "source": "USFS Cherokee"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "c398b11c-d189-4551-9ce5-62b81704d78d",
+          "type": "flood",
+          "message": "Recent heavy rain (1.2\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:02Z"
+        }
+      ],
       "source_url": "https://www.appalachiantrail.org"
     },
     {
@@ -688,7 +765,14 @@
         "last_updated": "2026-03-12T09:00:00Z",
         "source": "USFS Jefferson"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "4c53351a-ae7a-4627-a6b3-2d4d57c89bfe",
+          "type": "flood",
+          "message": "Recent heavy rain (1.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-23T17:47:03Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/gwj/recarea/?recid=7095"
     },
     {
