@@ -50,11 +50,11 @@
           "notes": "NC fishing license required. Check NCWRC regulations for size limits."
         }
       ],
-      "current_cfs": 808.0,
-      "gauge_ft": 3.09,
+      "current_cfs": 1980.0,
+      "gauge_ft": 4.5,
       "trend": "rising",
       "condition": "high",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "new-river-galax-va",
@@ -107,11 +107,11 @@
           "notes": "VA fishing license required. Check VDWR regulations for size and bag limits."
         }
       ],
-      "current_cfs": 2120.0,
-      "gauge_ft": 2.03,
+      "current_cfs": 3860.0,
+      "gauge_ft": 2.73,
       "trend": "rising",
       "condition": "high",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "watauga-river-nc",
@@ -172,10 +172,10 @@
         }
       ],
       "current_cfs": 2020.0,
-      "gauge_ft": 5.41,
-      "trend": "rising",
+      "gauge_ft": 5.42,
+      "trend": "steady",
       "condition": "flood",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "nolichucky-river-tn",
@@ -226,11 +226,11 @@
           "notes": "TN fishing license required. Check TWRA regulations for stocked trout sections."
         }
       ],
-      "current_cfs": 1370.0,
-      "gauge_ft": 42.31,
+      "current_cfs": 1360.0,
+      "gauge_ft": 42.3,
       "trend": "steady",
       "condition": "high",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "wilson-creek-nc",
@@ -290,7 +290,7 @@
         }
       ],
       "current_cfs": null,
-      "gauge_ft": 4.27,
+      "gauge_ft": 5.76,
       "trend": "unknown",
       "condition": "unknown",
       "last_updated": ""
@@ -343,11 +343,11 @@
           "notes": "Shallow entry \u2014 check depth before jumping. No facilities nearby."
         }
       ],
-      "current_cfs": 404.0,
-      "gauge_ft": 2.0,
-      "trend": "rising",
+      "current_cfs": 1380.0,
+      "gauge_ft": 3.26,
+      "trend": "steady",
       "condition": "high",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "south-toe-river-nc",
@@ -407,11 +407,11 @@
           "notes": "Popular on summer weekends. Water is very cold even in August \u2014 ideal for a quick dip after hiking."
         }
       ],
-      "current_cfs": 1420.0,
-      "gauge_ft": 2.73,
+      "current_cfs": 950.0,
+      "gauge_ft": 2.3,
       "trend": "steady",
-      "condition": "flood",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "condition": "high",
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "nantahala-river-nc",
@@ -463,11 +463,11 @@
           "notes": "NC fishing license required. Check NCWRC for delayed harvest and catch-and-release sections. Waders essential \u2014 water stays around 50\u00b0F year-round."
         }
       ],
-      "current_cfs": 808.0,
-      "gauge_ft": 2.96,
+      "current_cfs": 769.0,
+      "gauge_ft": 2.9,
       "trend": "steady",
       "condition": "optimal",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "french-broad-river-nc",
@@ -530,11 +530,11 @@
           "notes": "Fee required for resort pools. Some free natural seeps accessible from the river. Open year-round."
         }
       ],
-      "current_cfs": 2350.0,
-      "gauge_ft": 3.22,
+      "current_cfs": 3750.0,
+      "gauge_ft": 3.57,
       "trend": "steady",
-      "condition": "optimal",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "condition": "high",
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "pigeon-river-nc",
@@ -585,11 +585,11 @@
           "notes": "NC/TN state line runs through this section \u2014 check which license applies. Wading can be dangerous during releases."
         }
       ],
-      "current_cfs": 785.0,
-      "gauge_ft": 8.44,
-      "trend": "steady",
-      "condition": "optimal",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "current_cfs": 2280.0,
+      "gauge_ft": 9.66,
+      "trend": "rising",
+      "condition": "high",
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "hiwassee-river-tn",
@@ -642,11 +642,11 @@
           "notes": "TN fishing license required. Check TWRA for catch-and-release sections. Wading can be hazardous during releases \u2014 watch for TVA warnings."
         }
       ],
-      "current_cfs": 365.0,
-      "gauge_ft": 4.37,
+      "current_cfs": 296.0,
+      "gauge_ft": 4.11,
       "trend": "steady",
       "condition": "low",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     },
     {
       "id": "ocoee-river-tn",
@@ -697,12 +697,12 @@
           "notes": "Check USFS for public access and event schedules. Competition events may restrict public use."
         }
       ],
-      "current_cfs": 307.0,
-      "gauge_ft": 2.75,
+      "current_cfs": 313.0,
+      "gauge_ft": 2.76,
       "trend": "steady",
       "condition": "low",
-      "last_updated": "2026-12-23T20:25:04Z"
+      "last_updated": "2026-12-24T01:06:00Z"
     }
   ],
-  "last_updated": "2026-12-23T20:25:04Z"
+  "last_updated": "2026-12-24T01:06:00Z"
 }
