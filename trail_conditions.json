@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T17:47:03Z",
+  "last_updated": "2026-12-24T17:35:51Z",
   "total_trails": 25,
   "sources": [
     "NPS",
@@ -36,10 +36,10 @@
       },
       "alerts": [
         {
-          "id": "8af9fa91-d2b0-480f-a0a1-ba410919c018",
+          "id": "9c5d6061-1075-45d9-9681-642d59b24c15",
           "type": "flood",
-          "message": "Recent heavy rain (1.4\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:01Z"
+          "message": "Recent heavy rain (1.8\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:50Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48952"
@@ -72,10 +72,10 @@
       },
       "alerts": [
         {
-          "id": "74d5136f-ae56-402f-b958-3e0814279f93",
+          "id": "47e9af6f-4807-46b9-b5b0-68d99ecbe53e",
           "type": "flood",
-          "message": "Recent heavy rain (1.9\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:01Z"
+          "message": "Recent heavy rain (1.8\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:50Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48910"
@@ -107,10 +107,10 @@
       },
       "alerts": [
         {
-          "id": "2b99fed2-ec36-48a4-bc8a-8d81272a3ecc",
+          "id": "45bead63-f194-4391-9961-3a53ac582978",
           "type": "flood",
-          "message": "Recent heavy rain (1.9\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:01Z"
+          "message": "Recent heavy rain (2.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:50Z"
         }
       ],
       "source_url": "https://www.nps.gov/blri/planyourvisit/beacon-heights.htm"
@@ -143,10 +143,10 @@
       },
       "alerts": [
         {
-          "id": "f34a5b3b-87a7-4f77-9533-8953e45a826f",
+          "id": "4b4969d7-8070-4dbf-ba51-15fd99dbfe00",
           "type": "flood",
           "message": "Recent heavy rain (1.8\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:01Z"
+          "posted": "2026-12-24T17:35:50Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48970"
@@ -178,10 +178,10 @@
       },
       "alerts": [
         {
-          "id": "19eaaabe-79fa-4864-ad76-b5f044e3cbe3",
+          "id": "f89b6839-9aca-47e0-a336-d6119b64064d",
           "type": "flood",
-          "message": "Recent heavy rain (2.5\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:01Z"
+          "message": "Recent heavy rain (3.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://grandfathermtn.com/grandfather-trail/"
@@ -242,10 +242,10 @@
       },
       "alerts": [
         {
-          "id": "e1590ba7-219e-4942-85d2-2b561a6624fc",
+          "id": "3c636692-40e5-4185-8ed4-50508573ad10",
           "type": "flood",
-          "message": "Recent heavy rain (2.0\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:02Z"
+          "message": "Recent heavy rain (1.9\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48915"
@@ -277,10 +277,10 @@
       },
       "alerts": [
         {
-          "id": "c796faf1-3fef-4d02-97dc-39ee78356ea7",
+          "id": "25325c81-e8a0-4570-a75b-81a040946969",
           "type": "flood",
-          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:02Z"
+          "message": "Recent heavy rain (1.3\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48960"
@@ -312,10 +312,10 @@
       },
       "alerts": [
         {
-          "id": "9f0e6134-70a6-4459-aaee-a291cb465d6a",
+          "id": "a9d9aeb0-cfac-4bcc-9b15-a945efa4e2ac",
           "type": "flood",
-          "message": "Recent heavy rain (2.5\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:02Z"
+          "message": "Recent heavy rain (3.0\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://www.nps.gov/blri/planyourvisit/linn-cove-viaduct.htm"
@@ -348,10 +348,10 @@
       },
       "alerts": [
         {
-          "id": "ec2d1d58-d95c-436a-8cb3-926058a46ce4",
+          "id": "d5a17e52-5714-4253-a9a5-8011e0a16f55",
           "type": "flood",
-          "message": "Recent heavy rain (1.2\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:02Z"
+          "message": "Recent heavy rain (1.3\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48930"
@@ -411,10 +411,10 @@
       },
       "alerts": [
         {
-          "id": "0bf2b8c6-c0c2-4024-8045-48caf9b8bb87",
+          "id": "427f898b-82c7-4830-8e1d-74feab00caa9",
           "type": "flood",
-          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:02Z"
+          "message": "Recent heavy rain (1.3\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/cherokee/recarea/?recid=34850"
@@ -446,10 +446,10 @@
       },
       "alerts": [
         {
-          "id": "c398b11c-d189-4551-9ce5-62b81704d78d",
+          "id": "39e48df7-dd66-4445-a694-751215a3e038",
           "type": "flood",
-          "message": "Recent heavy rain (1.2\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:02Z"
+          "message": "Recent heavy rain (1.5\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://www.appalachiantrail.org"
@@ -623,7 +623,14 @@
         "last_updated": "2026-03-14T08:00:00Z",
         "source": "USFS Jefferson"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "41e603b9-f233-4c7d-8fd1-131b3bcd4471",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/gwj/recarea/?recid=7075"
     },
     {
@@ -652,7 +659,14 @@
         "last_updated": "2026-03-14T08:30:00Z",
         "source": "VA DCR Grayson Highlands"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "645b624d-8af4-4aa9-a7b9-ba0a971a3c3f",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
+        }
+      ],
       "source_url": "https://www.dcr.virginia.gov/state-parks/grayson-highlands"
     },
     {
@@ -737,7 +751,14 @@
         "last_updated": "2026-03-13T10:00:00Z",
         "source": "USFS Jefferson"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "ab6938f4-5e5f-4b59-9f8f-eef1be592014",
+          "type": "flood",
+          "message": "Recent heavy rain (1.1\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/gwj/recarea/?recid=7085"
     },
     {
@@ -767,10 +788,10 @@
       },
       "alerts": [
         {
-          "id": "4c53351a-ae7a-4627-a6b3-2d4d57c89bfe",
+          "id": "56b0be7e-1e09-48d9-9345-59f5f4001a23",
           "type": "flood",
-          "message": "Recent heavy rain (1.0\") \u2014 water crossings may be elevated",
-          "posted": "2026-12-23T17:47:03Z"
+          "message": "Recent heavy rain (1.3\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
         }
       ],
       "source_url": "https://www.fs.usda.gov/recarea/gwj/recarea/?recid=7095"
@@ -800,7 +821,14 @@
         "last_updated": "2026-03-13T08:00:00Z",
         "source": "USFS Jefferson"
       },
-      "alerts": [],
+      "alerts": [
+        {
+          "id": "cc87ff76-2891-4f70-91f7-7656eba74499",
+          "type": "flood",
+          "message": "Recent heavy rain (1.2\") \u2014 water crossings may be elevated",
+          "posted": "2026-12-24T17:35:51Z"
+        }
+      ],
       "source_url": "https://www.fs.usda.gov/recarea/gwj/recarea/?recid=7100"
     }
   ]
